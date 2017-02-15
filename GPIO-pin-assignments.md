@@ -34,7 +34,6 @@ The "swappable function" groups 6 GPIOs and 2 grounds into a single block of pin
 ### Skittles
 | Function | BCM pin  | Header | Header | BCM pin   | Function  |
 | -------- |:--------:| -----: | :----- |:---------:| --------: |
-
 | *Unused* | GPIO13 | 33 | 34 | GND | Ground |
 | Lifter servo | GPIO19 | 35 | 36 | GPIO16 | *Unused* |
 | Ball flinger 1 speed controller | GPIO26 | 37 | 38 | GPIO20 | Ball flinger 2 speed controller (optional) |
