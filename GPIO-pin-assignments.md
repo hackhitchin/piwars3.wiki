@@ -6,13 +6,13 @@
 
 | Function | BCM pin  | Header | Header | BCM pin   | Function  |
 | -------- |:--------:| -----: | :----- |:---------:| --------: |
-| Supply to laser boards | 3.3V | 1 | 2 | 5V |  |
-| I<sup>2</sup>C data | SDA | 3 | 4 | 5V | |
-| I<sup>2</sup>C clock | SCL | 5 | 6 | GND | |
-| Left sensor XSHUT | GPIO4 | 7 | 8 | TXD | *Reserved for serial* |
-| Ground | GND | 9 | 10 | RXD | *Reserved for serial* |
-| Front sensor XSHUT | GPIO17 | 11 | 12 | GPIO18 | **free** |
-| Right sensor XSHUT | GPIO27 | 13 | 14 | GND | |
+| Supply to laser rangerfinder | 3.3V | 1 | 2 | 5V | |
+| I<sup>2</sup>C data (laser rangefinder) | SDA | 3 | 4 | 5V | Board power input (?) |
+| I<sup>2</sup>C clock (laser rangefinder) | SCL | 5 | 6 | GND | Board power input (?) |
+| Left sensor XSHUT (laser rangefinder) | GPIO4 | 7 | 8 | TXD | *Reserved for serial* |
+| Laser rangefinder ground | GND | 9 | 10 | RXD | *Reserved for serial* |
+| Front sensor XSHUT (laser rangefinder) | GPIO17 | 11 | 12 | GPIO18 | **free** |
+| Right sensor XSHUT (laser rangefinder) | GPIO27 | 13 | 14 | GND | |
 | **free** | GPIO22 | 15 | 16 | GPIO23 | *Reserved for APA102 LEDs* |
 | | 3.3V | 17 | 18 | GPIO24 | *Reserved for APA102 LEDs* |
 | *Reserved for SPI* | SPI_MOSI | 19 | 20 | GND | |
