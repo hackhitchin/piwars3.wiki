@@ -21,8 +21,8 @@
 | | GND | 25 | 26 | SPI_CE1_N | *Reserved for SPI* |
 | *Not available (ID ROM)* | ID_SD | 27 | 28 | ID_SC | *Not available (ID ROM)* |
 | | | 29 | 30 | GND | |
-| | | 31 | 32 | GND | |
-| | | 33 | 34 | | |
+| | | 31 | 32 | | |
+| | | 33 | 34 | GND | |
 | | | 35 | 36 | | |
 | | | 37 | 38 | | |
 | | GND | 39 | 40 | | |
