@@ -11,17 +11,17 @@
 | I<sup>2</sup>C clock | SCL | 5 | 6 | GND | |
 | Left sensor XSHUT | GPIO4 | 7 | 8 | TXD | *Reserved for serial* |
 | Ground | GND | 9 | 10 | RXD | *Reserved for serial* |
-| Front sensor XSHUT | GPIO17 | 11 | 12 | | |
+| Front sensor XSHUT | GPIO17 | 11 | 12 | GPIO18 | **free** |
 | Right sensor XSHUT | GPIO27 | 13 | 14 | GND | |
-| | | 15 | 16 | GPIO23 | *Reserved for APA102 LEDs* |
+| **free** | GPIO22 | 15 | 16 | GPIO23 | *Reserved for APA102 LEDs* |
 | | 3.3V | 17 | 18 | GPIO24 | *Reserved for APA102 LEDs* |
 | *Reserved for SPI* | SPI_MOSI | 19 | 20 | GND | |
-| *Reserved for SPI* | SPI_MISO| 21 | 22 | | |
+| *Reserved for SPI* | SPI_MISO| 21 | 22 | GPIO25 | **free** |
 | *Reserved for SPI* | SPI_CLK | 23 | 24 | SPI_CE0_N | *Reserved for SPI* |
 | | GND | 25 | 26 | SPI_CE1_N | *Reserved for SPI* |
 | *Not available (ID ROM)* | ID_SD | 27 | 28 | ID_SC | *Not available (ID ROM)* |
 | Left motor controller | GPIO5 | 29 | 30 | GND | Motor controller ground |
-| Right motor controller | GPIO6 | 31 | 32 | | |
+| Right motor controller | GPIO6 | 31 | 32 | GPIO12 | **free** |
 | Swappable function 1 | GPIO13 | 33 | 34 | GND | Swappable function ground |
 | Swappable function 2 | GPIO19 | 35 | 36 | GPIO16 | Swappable function 3 |
 | Swappable function 4 | GPIO26 | 37 | 38 | GPIO20 | Swappable function 5 |
