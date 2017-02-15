@@ -32,6 +32,8 @@
 The "swappable function" groups 6 GPIOs and 2 grounds into a single block of pins which allow mounted devices to be easily changed from one challenge to the next using an 8x2 IDC header and ribbon cable, or smaller if available.
 
 ### Skittles
+| Function | BCM pin  | Header | Header | BCM pin   | Function  |
+| -------- |:--------:| -----: | :----- |:---------:| --------: |
 
 | *Unused* | GPIO13 | 33 | 34 | GND | Ground |
 | Lifter servo | GPIO19 | 35 | 36 | GPIO16 | *Unused* |
@@ -40,6 +42,8 @@ The "swappable function" groups 6 GPIOs and 2 grounds into a single block of pin
 
 ### Golf
 
+| Function | BCM pin  | Header | Header | BCM pin   | Function  |
+| -------- |:--------:| -----: | :----- |:---------:| --------: |
 | *Unused* | GPIO13 | 33 | 34 | GND | Ground |
 | *Unused* | GPIO19 | 35 | 36 | GPIO16 | *Unused* |
 | *Unused* | GPIO26 | 37 | 38 | GPIO20 | *Unused* |
@@ -47,6 +51,8 @@ The "swappable function" groups 6 GPIOs and 2 grounds into a single block of pin
 
 ### Auxiliary motors
 
+| Function | BCM pin  | Header | Header | BCM pin   | Function  |
+| -------- |:--------:| -----: | :----- |:---------:| --------: |
 | *Unused* | GPIO13 | 33 | 34 | GND | Ground |
 | *Unused* | GPIO19 | 35 | 36 | GPIO16 | *Unused* |
 | *Unused* | GPIO26 | 37 | 38 | GPIO20 | Aux 1 |
