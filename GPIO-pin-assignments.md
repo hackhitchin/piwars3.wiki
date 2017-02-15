@@ -5,7 +5,7 @@
 ## Laser rangefinder
 
 | Header pin | BCM pin   | Function  |
-| ---------- |:---------:| -----:|
+| ---------- |:---------:| :----- |
 | 1          | 3.3V      | Supply to laser boards |
 | 3          | SDA       | I<sup>2</sup>C data |
 | 5          | SCL       | I<sup>2</sup>C clock |
