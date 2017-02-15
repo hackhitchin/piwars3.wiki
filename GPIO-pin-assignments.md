@@ -20,12 +20,41 @@
 | *Reserved for SPI* | SPI_CLK | 23 | 24 | SPI_CE0_N | *Reserved for SPI* |
 | | GND | 25 | 26 | SPI_CE1_N | *Reserved for SPI* |
 | *Not available (ID ROM)* | ID_SD | 27 | 28 | ID_SC | *Not available (ID ROM)* |
-| | | 29 | 30 | GND | |
-| | | 31 | 32 | | |
-| | | 33 | 34 | GND | |
-| | | 35 | 36 | | |
-| | | 37 | 38 | | |
-| | GND | 39 | 40 | | |
+| Left motor controller | GPIO5 | 29 | 30 | GND | Motor controller ground |
+| Right motor controller | GPIO6 | 31 | 32 | | |
+| Swappable function 1 | GPIO13 | 33 | 34 | GND | Swappable function ground |
+| Swappable function 2 | GPIO19 | 35 | 36 | GPIO16 | Swappable function 3 |
+| Swappable function 4 | GPIO26 | 37 | 38 | GPIO20 | Swappable function 5 |
+| Swappable function ground | GND | 39 | 40 | GPIO21 | Swappable function 6 |
+
+## Swappable function
+
+The "swappable function" groups 6 GPIOs and 2 grounds into a single block of pins which allow mounted devices to be easily changed from one challenge to the next using an 8x2 IDC header and ribbon cable, or smaller if available.
+
+### Skittles
+
+| *Unused* | GPIO13 | 33 | 34 | GND | Ground |
+| Lifter servo | GPIO19 | 35 | 36 | GPIO16 | *Unused* |
+| Ball flinger 1 speed controller | GPIO26 | 37 | 38 | GPIO20 | Ball flinger 2 speed controller (optional) |
+| Ground | GND | 39 | 40 | GPIO21 | Pusher arm servos |
+
+### Golf
+
+| *Unused* | GPIO13 | 33 | 34 | GND | Ground |
+| *Unused* | GPIO19 | 35 | 36 | GPIO16 | *Unused* |
+| *Unused* | GPIO26 | 37 | 38 | GPIO20 | *Unused* |
+| Ground | GND | 39 | 40 | GPIO21 | Golf swing servo |
+
+### Auxiliary motors
+
+| *Unused* | GPIO13 | 33 | 34 | GND | Ground |
+| *Unused* | GPIO19 | 35 | 36 | GPIO16 | *Unused* |
+| *Unused* | GPIO26 | 37 | 38 | GPIO20 | Aux 1 |
+| Ground | GND | 39 | 40 | GPIO21 | Aux 2 |
+
+### Line following
+
+Unknown at the moment how line-following will be done, but sensors could be connected to some of the 6 GPIOs
 
 ## Laser rangefinder
 
