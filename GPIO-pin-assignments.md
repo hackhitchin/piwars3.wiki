@@ -35,9 +35,9 @@ The "swappable function" groups 6 GPIOs and 2 grounds into a single block of pin
 | Function | BCM pin  | Header | Header | BCM pin   | Function  |
 | -------- |:--------:| -----: | :----- |:---------:| --------: |
 | *Unused* | GPIO13 | 33 | 34 | GND | Ground |
-| Lifter servo | GPIO19 | 35 | 36 | GPIO16 | *Unused* |
-| Ball flinger 1 speed controller | GPIO26 | 37 | 38 | GPIO20 | Ball flinger 2 speed controller (optional) |
-| Ground | GND | 39 | 40 | GPIO21 | Pusher arm servos |
+| Lifter servo | GPIO19 | 35 | 36 | GPIO16 | Pusher 1 servo |
+| Pusher 2 servo | GPIO26 | 37 | 38 | GPIO20 | Ball flinger 1 speed controller |
+| Ground | GND | 39 | 40 | GPIO21 | Ball flinger 2 speed controller |
 
 ### Golf
 
