@@ -15,10 +15,10 @@
 | Right sensor XSHUT (laser rangefinder) | GPIO27 | 13 | 14 | GND | |
 | **free** | GPIO22 | 15 | 16 | GPIO23 | *Reserved for APA102 LEDs* |
 | | 3.3V | 17 | 18 | GPIO24 | *Reserved for APA102 LEDs* |
-| *Reserved for SPI* | SPI_MOSI | 19 | 20 | GND | |
-| *Reserved for SPI* | SPI_MISO| 21 | 22 | GPIO25 | **free** |
-| *Reserved for SPI* | SPI_CLK | 23 | 24 | SPI_CE0_N | *Reserved for SPI* |
-| | GND | 25 | 26 | SPI_CE1_N | *Reserved for SPI* |
+| <strike>*Reserved for SPI*</strike> **free** | <strike>SPI_MOSI</strike> GPIO10 | 19 | 20 | GND | |
+| <strike>*Reserved for SPI*</strike> **free** | <strike>SPI_MISO</strike> GPIO9| 21 | 22 | GPIO25 | **free** |
+| <strike>*Reserved for SPI*</strike> **free** | <strike>SPI_CLK</strike> GPIO11 | 23 | 24 | <strike>SPI_CE0_N</strike> GPIO8 | <strike>*Reserved for SPI*</strike> **free**  |
+| | GND | 25 | 26 | <strike>SPI_CE1_N</strike> GPIO7 | <strike>*Reserved for SPI*</strike> **free** |
 | *Not available (ID ROM)* | ID_SD | 27 | 28 | ID_SC | *Not available (ID ROM)* |
 | Left motor controller | GPIO5 | 29 | 30 | GND | Motor controller ground |
 | Right motor controller | GPIO6 | 31 | 32 | GPIO12 | **free** |
@@ -69,5 +69,5 @@ This uses 7 contiguous pins in a single line, so a 7-way ribbon jumper cable can
 
 * APA102 LEDs are daisy-chained with a data and clock line from the Pi. The Pimoroni Blinkt board uses them; the Blinkt library is good for driving any number of them, and uses GPIO23 and 24 by default
 * Serial is reserved for Arduino or anything else which needs a serial port
-* SPI is reserved in case we fit a display which needs it
+* <strike>SPI is reserved in case we fit a display which needs it</strike> We have an I2C display board
 * ID ROM is reserved for HAT peripheral identification and shouldn't be used for anything else in case it interferes with the boot process
